@@ -6,7 +6,7 @@
 #
 #   jobs:
 #     pr-check:
-#       uses: n3ary/actions/.github/workflows/pr-check.yml@v23
+#       uses: n3ary/actions/.github/workflows/pr-check.yml@v25
 #       with:
 #         enable-drift-check: 'true'   # or false
 #     # repo-specific jobs
